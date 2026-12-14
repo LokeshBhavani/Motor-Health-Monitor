@@ -15,7 +15,7 @@
 
 ### 📌 Overview
 
-An embedded **predictive maintenance and condition monitoring system** built on the **ESP32-S3** for a **12V DC motor**. Instead of relying on external cloud dashboards or separate web servers, the microcontroller hosts a **self-contained, single-file web application** directly from flash memory—streaming live rotational speed, thermal state, and 3-axis vibration telemetry over Wi-Fi to any browser.
+An embedded **predictive maintenance and condition monitoring system** built on the **ESP32-S3** for a **Any motors**. Instead of relying on external cloud dashboards or separate web servers, the microcontroller hosts a **self-contained, single-file web application** directly from flash memory—streaming live rotational speed, thermal state, and 3-axis vibration telemetry over Wi-Fi to any browser.
 
 ---
 
@@ -43,7 +43,6 @@ An embedded **predictive maintenance and condition monitoring system** built on 
 | **KY-035 Hall Sensor** | Non-contact Shaft RPM Measurement | Digital Interrupt | `GPIO 4` | Detects neodymium magnet mounted on motor shaft |
 | **DS18B20 Sensor** | Motor Casing Thermal Monitoring | 1-Wire Digital | `GPIO 5` | Requires `4.7kΩ` pull-up resistor between DATA & 3.3V |
 | **ADXL345 Accelerometer** | 3-Axis Vibration & Imbalance Detection | I2C (`SDA` / `SCL`) | `GPIO 8` / `GPIO 9` | Measures X, Y, Z acceleration & vibration RMS |
-| **12V DC Motor** | Monitored Target Load | External 12V Supply | — | Isolated 12V power rail with common GND |
 
 ---
 
